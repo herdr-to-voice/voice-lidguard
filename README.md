@@ -67,6 +67,16 @@
 - 와이파이 암호를 묻거나 받지 않습니다.
 - 인터넷에 직접 연결하지 않습니다.
 
+## 꽂기 전에 써 보기
+
+음성 서버를 건드리지 않고 이 맥의 앱과 통하는지 봅니다.
+
+```bash
+node scripts/try.mjs          # 읽기만
+node scripts/try.mjs panel    # 앱 패널 열기
+node scripts/try.mjs extend   # 시간을 정해 켜 둔 때만: 1분 늘렸다가 되돌리기
+```
+
 ## 시험
 
 `npm test` 는 `core.lock.json` 에 적힌 본체를 받아 시험합니다. 가짜 앱으로 돌고 실제 잠자기 설정과 와이파이는 건드리지 않습니다.
